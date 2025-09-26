@@ -1,0 +1,93 @@
+/* Reset Default Styles */
+@import url('./header.css');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Styling */
+body {
+  
+    align-items: center;
+    /* background-color: #f4f4f4; */
+    background: url("/images/together3.jpg") no-repeat center center;
+    background-size: cover;
+    /* height: max-content; */
+    /* z-index: 10; */
+}
+
+/* Signup Container */
+.signup-container {
+    margin: 30px auto 30px  auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+    /* z-index: 2; */
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Group */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Checkbox & Radio Group */
+.checkbox-group,
+.radio-group {
+    text-align: center;
+    margin: 10px 0;
+    font-size: small;
+}
+
+
+.radio-group  label {
+    display: inline;
+    margin-right: 10px;
+}
+.checkbox-group,
+ label {
+    display: inline;
+    margin-right: 22px;
+}
+
+/* Signup Button */
+.signup-btn {
+    width: 100%;
+    background: #00a4e0;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.signup-btn:hover {
+    background: blue;
+}

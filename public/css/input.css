@@ -1,0 +1,89 @@
+
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="password"] {
+  width: 220px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin:10px ;
+    justify-content: center;
+    align-content: center;
+}
+input[type="file"]{ 
+    width: 420px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin:10px ;
+    justify-content: center;
+    align-content: center;
+}
+.radio-group input{
+  width: 35%;
+  height: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.checkbox-group input{
+  width: 35%;
+  height: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.flex,.input-group{
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+  }
+  form{
+    margin: 50px 2%;
+    
+  }
+  /* Heading */
+  h2 {
+      color: #333;
+  }
+  
+  /* Input Group */
+ 
+  label {
+      font-weight: bold;
+  }
+  
+  /* Checkbox & Radio Group */
+  .checkbox-group,
+  .radio-group {
+      display: flex;
+      flex-wrap: wrap;
+      font-size: small;
+      width: 100%;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+  }
+  
+  
+  
+  
+  /* Signup Button */
+  .signup-btn {
+      background: #00a4e0;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+  }
+  
+  .signup-btn:hover {
+      background: blue;
+  }
+  
+  

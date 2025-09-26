@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Membership | Together Culture</title>
+    <link
+      href="./https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/profile.css" rel="stylesheet" />
+  </head>
+  <body>
+     <!-- Logo -->
+     {{header}}
+    <div class="features">
+      {{sidebar}}
+      <div id="feature-box">
+        
+
+     
+  {{alerted}}
+  <div class="cardflexer2">
+          <div class="content">
+           <img src="svg/user-solid.svg" alt="My SVG Image" width="100" height="100">
+
+
+
+            <h4> {{role}}</h4>
+          <div class="span">
+            <span for="">Full Name</span> : <span for="">{{firstname}} {{lastname}}</span>
+          </div>
+          <div class="span">
+            <span for="">Gender</span> : <span for="">{{gender}}</span>
+          </div>
+          <div class="span">
+            <span for="">Username</span> : <span for="">{{username}}</span>
+          </div>  <div class="span">
+            <span for="">County</span> : <span for="">{{county}}</span>
+          </div>
+          <div class="span">
+            <span for="">City</span> : <span for="">{{city}}</span>
+          </div>
+          <div class="span">
+            <span for="">Country</span> : <span for="">{{countryOption}}</span>
+          </div>
+          <div class="span">
+            <span for="">Email</span> : <span for="">{{email}}</span>
+          </div>  <div class="span">
+            <span for="">Date of Birth</span> : <span for="">{{dateofbirth}}</span>
+          </div>  <div class="span">
+            <span for="">Address</span> : <span for="">{{address}}</span>
+          </div>
+          <div>
+            <span for="">Telephone</span> : <span for="">{{phonenumber}}</span>
+          </div>
+          <br>
+          <div style="font-weight: bolder;">
+            <span for="">Events</span> : <span for=""><a href="./viewmemberBookings.html?id={{id}}">View list</a></span>
+          </div>
+          <div>
+            <p >Interest:</p> 
+            <div>
+              <ul style="width: 100%;gap: 0px 20px;text-align: left;display: flex;flex-wrap: wrap; " >
+              <li>{{interest}}</li>
+              
+            
+           </ul></div></div>
+           <div>
+            <p >Content Type Subscription:</p> 
+            <div>
+              <ul style="width: 100%;gap: 0px 20px;text-align: left;display: flex;flex-wrap: wrap; " >
+              <li>{{contenttype}}</li>
+              
+            
+           </ul></div>
+          </div>
+          <div>
+            <a href="./editprofile.html?id={{id}}"><button type="button" class="signup-btn">Edit</button></a>
+          </div>
+          </div>
+
+        
+          </div>  
+          
+      </div>
+    </div>
+
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+  </body>
+</html>
+
+

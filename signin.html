@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="./css/signin.css">
+</head>
+<body>
+  <header class="header">
+    <!-- Logo -->
+    <a href="./index.html" style="text-decoration: none;">  <div class="logo">
+      <span class="black-text">Together</span>
+       
+      <span class="white-text">CULTURE</span>
+    </div></a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a href="./#membership2">About</a>
+      <a href="./#membership1">Kite Festival</a>
+      <a href="./#join">Membership</a>
+      <a href="./#membership3">Resources</a>
+      <a href="./signin.html">Login</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="actions">
+      <!-- <span class="cart-icon">🛒</span> -->
+      <a href="./signup.html"> <button class="join-btn" >Join us</button></a>
+    </div>
+  </header>
+  {{alerted}}
+  
+    <div class="signup-container">
+    
+        <h2>Sign In</h2>
+
+
+        
+        <form action="./signin.html" method="post">
+         
+
+            <!-- Email Input -->
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+          
+            <!-- Password Input -->
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+          
+
+            <!-- Signup Button -->
+            <button type="submit" class="signup-btn">Sign In</button>
+        </form>
+    </div>
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+</body>
+</html>

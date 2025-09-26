@@ -1,0 +1,17 @@
+{
+  "name": "togetherculture",
+  "version": "1.0.0",
+  "description": "community app",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "proCommunity dev",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "mysql2": "^3.13.0"
+  }
+}

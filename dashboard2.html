@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Membership | Together Culture</title>
+    <link
+      href="./https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href=".//css/dashboard.css" rel="stylesheet" />
+  </head>
+  <body>
+    
+      <!-- Logo -->
+     {{header}}
+  
+
+    <div class="features">
+      {{sidebar}}
+      <div id="feature-box">
+  {{alerted}}
+  <div class="tags">
+          <span class="category"><img src="svg/tags-solid.svg" alt="My SVG Image"  class="mark"> Full Content Series: </span>
+          <span class="series">   <a href="./searchcontents.html?id=1"><span> <img src="svg/hashtag-solid.svg" alt="My SVG Image"  class="mark">Events</span> </a>
+          <a href="./searchcontents.html?id=4"> <span> <img src="svg/hashtag-solid.svg" alt="My SVG Image"  class="mark">Newsletter</span> </a>
+          <a href="./searchcontents.html?id=2">  <span> <img src="svg/hashtag-solid.svg" alt="My SVG Image"  class="mark">Activities</span> </a>
+            <a href="./searchcontents.html?id=3"> <span> <img src="svg/hashtag-solid.svg" alt="My SVG Image"  class="mark">Educational</span> </a>
+              <a href="./searchcontents.html?id=5">  <span> <img src="svg/hashtag-solid.svg" alt="My SVG Image"  class="mark">Meetings</span> </a> 
+            </span>
+         </div>
+
+        
+        <div class="cardflexer">
+          <a class="signup-container" href="./managemembership.html">  
+            <span>Total Visitors</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+
+              {{AVC}}
+            </div>
+          </a>
+
+          <a class="signup-container" href="./managemembership.html">  
+            <span>Total Members</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+
+            {{AMC}}
+    
+            </div>
+          </a>
+
+          <a class="signup-container" href="./searchcontentsday.html?day=all">  
+            <span>Total Contents</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+
+            {{ACC}}
+    
+            </div>
+          </a>
+
+          <a class="signup-container" href="./managemembership.html">  
+            <span>Daily Registered Visitors</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+              
+
+            {{TVC}}
+            </div>
+          </a>
+          <a class="signup-container" href="./managemembership.html">  
+            <span>Daily Members Upgrade</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+
+            {{AUC}}
+            
+            </div>
+          </a>
+
+          <a class="signup-container" href="./searchcontentsday.html?day=today">  
+            <span>Daily Contents</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            >
+
+            {{TCC}}
+            
+            </div>
+          </a>
+          <!-- <a class="signup-container" href="./searchevents.html">  
+            <span>Other Events</span>
+            <div
+              style="
+                margin-right: 15px;
+                background-color: black;
+                color: white;
+                height: 22px;
+                width: 20px;
+                border-radius: 10px;
+                margin: auto auto;
+              "
+            ></div>
+          </a> -->
+        </div>
+        <div class="searchbar">
+          <input placeholder="Content search word" id="first"/>
+              <input  id="third" value="3" hidden/>
+              <button onclick="sendRequest()">Search </button>
+        </div>
+        <div class="cardflexer2" id="response">
+          
+          {{contents}}
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+    <script>
+      function sendRequest() {
+          const value1 = document.getElementById("first").value;
+          const value3 = document.getElementById("third").value;
+          
+          fetch("/getDatadashbord", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ value1: value1,value3:value3})
+          })
+          .then(response => response.json())
+          .then(data => {
+              document.getElementById("response").innerHTML = data.message.toString();
+          })
+          .catch(error => console.error("Error:", error));
+      }
+  </script>
+  </body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="./css/signup.css">
+</head>
+<body>
+    <header class="header">
+        <!-- Logo -->
+        <a href="./index.html" style="text-decoration: none;">  <div class="logo">
+            <span class="black-text">Together</span>
+       
+        <span class="white-text">CULTURE</span>
+          </div></a>
+  
+        <!-- Navigation -->
+        <nav class="nav">
+          <a href="./#membership2">About</a>
+          <a href="./#membership1">Kite Festival</a>
+          <a href="./#join">Membership</a>
+          <a href="./#membership3">Resources</a>
+          <a href="./signin.html">Login</a>
+        </nav>
+  
+        <!-- Actions -->
+        <div class="actions">
+          <!-- <span class="cart-icon">🛒</span> -->
+          <a href="./signup.html"> <button class="join-btn" >Join us</button></a>
+        </div>
+      </header>
+    <div class="signup-container">
+        <h2>Sign Up</h2>
+        <form action="./signup.html" method="post">
+            <!-- Name Input -->
+            <!-- <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div> -->
+
+            <!-- Email Input -->
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <!-- Username Input -->
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+            </div>
+
+            <!-- Password Input -->
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" class="password" id="password1"  required>
+            </div>
+
+             <!-- Password Input -->
+             <div class="input-group">
+                <label for="confpassword">Confirm Password</label>
+                <input type="password" class="password" id="password2" name="password" required onfocusout="checkPassword()">
+            </div>
+
+            <!-- Gender Selection (Radio Buttons) -->
+            <h4>Select Gender:</h4>
+            <div class="radio-group">
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+            </div>
+<br>
+            <!-- Terms & Conditions Checkbox -->
+            <!-- <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the terms & conditions</label>
+            </div> -->
+
+             <!-- Terms & Conditions Checkbox -->
+             <h4>Select Interests:</h4>
+             <div class="checkbox-group">
+               
+                <input type="checkbox" id="terms" name="terms" value="experiencing" required>
+                <label for="terms">Experiencing</label>         
+                  <input type="checkbox" id="terms" name="terms" value="creating">
+                <label for="terms">Creating</label>
+                <input type="checkbox" id="terms" name="terms" value="caring">
+                <label for="terms">Caring</label>
+                <input type="checkbox" id="terms" name="terms" value="sharing">
+                <label for="terms">Sharing</label>
+                <input type="checkbox" id="terms" name="terms" value="working">
+                <label for="terms">working</label>
+            </div>
+<br>
+
+            <!-- Signup Button -->
+            <button type="submit" class="signup-btn">Sign Up</button>
+        </form>
+    </div>
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+
+
+
+    <script>
+        // Loging page authentication(encryptions for password)
+       function checkPassword(){
+            var passw1 = document.getElementById('password1').value;
+            var passw2 = document.getElementById('password2').value;
+
+            var result = passw2 == passw1? true : false;
+            if(!result){
+                document.getElementById('password1').value =""
+        document.getElementById('password2').value="";
+                alert("Password does not match");
+            }else{
+                return;
+            }
+            
+           
+  
+        }
+ 
+    </script>
+
+</body>
+</html>

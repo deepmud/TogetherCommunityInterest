@@ -1,0 +1,51 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  min-width: 100%;
+  
+}
+.features {
+  display: flex;
+  background: url("../images/together3.jpg") no-repeat center center;
+  background-size: cover;
+  /* margin-top: 40px; */
+}
+.nav2{
+  background-color:#161616;
+padding: 50px 30px;
+  width: 20%;
+  box-shadow: 100px 0px white;
+
+}#feature-box {
+  background: url("../images/together3.jpg") no-repeat center center;
+    background-size: cover;
+  width: 80%; display: flex;
+  flex-wrap: wrap;
+
+}
+a.nav2a{
+  display: block;
+  color:white;
+ height: 50px;
+ width: 200px;
+
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+  .nav {
+    display: none; /* Hide navigation on small screens */
+  }
+}
+
+.searchbar{
+  height: 30px; width: 100%; background-color: black; color: blanchedalmond;margin-top: 20px;
+  display: flex; align-items: start; justify-content: center; gap: 10px;
+}
+
+a{
+  color:white;
+}
+

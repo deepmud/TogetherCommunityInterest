@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Membership | Together Culture</title>
+    <link
+      href="./https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href=".//css/editprofile.css" rel="stylesheet" />
+  </head>
+  <body>
+    {{header}}
+    <div class="features">
+      {{sidebar}}
+      <div id="feature-box">
+        <div class="signup-container">
+          <h2>Edit Profile</h2>
+
+
+          <form action="editprofile.html" method="post">
+
+
+            
+              <!-- Email Input -->
+              <input type="text" hidden name="id" value="{{id}}">
+              <div class="flex">
+                <div class="input-group">
+                <label for="email">First Name</label>
+                <input type="text" id="name" name="firstname" value="{{firstname}}" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+            </div>
+
+            <div class="input-group">
+              <label for="email">Last Name</label>
+              <input type="text" id="name" name="lastname" value="{{lastname}}" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+          </div>
+
+        </div>
+          <div class="flex">
+            <div class="input-group">
+            <label for="email">County</label>
+            <input type="text" id="county" name="county" value="{{county}}" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+        </div>
+        <div class="input-group">
+          <label for="email">Country</label>
+          <input type="text" id="country" name="country" value="{{countryOption}}" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+      </div>
+        </div>
+        <div class="flex">
+          <div class="input-group">
+            <label for="email">City</label>
+            <input type="text" id="email" name="city" value="{{city}}" required pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+        </div>
+              <!-- Email Input -->
+              <div class="input-group">
+                  <label for="email">Date Of birth</label>
+                  <input type="date" id="dob" name="dob" value="{{dateofbirth}}" required>
+              </div>
+            </div>
+  
+              <!-- Username Input -->
+        <div class="flex">
+          <div class="input-group">
+                  <label for="username">Username</label>
+                  <input type="text" id="username" name="username" value="{{username}}" required  pattern="[A-Za-z]{1,16}"  title="capitalize and less than sixteen characters and no number">
+              </div>
+              <div class="input-group">
+                <label for="email">Telephone</label>
+                <input type="text" id="phone" name="phone" value="{{phonenumber}}" title="(+44/0)3638838734 (13 characters)"  pattern="^((\+[1-9]\d{0,2})|0)\d{10}$" required>
+            </div>
+            </div>
+            <div class="flex">
+              <div class="input-group">
+                      <label for="username">Gender</label>
+                      <input type="text" id="gender" name="gender" value="{{gender}}" placeholder="male/female" pattern="^(male|female)$" required>
+                  </div> 
+                  <div class="input-group">
+                    <label for="email">Address</label>
+                    <input type="text" id="phone" name="address" value="{{address}}"  title="55 ave road,new ark rd" required>
+                </div>
+                </div> 
+           
+  <br>
+  
+               <!-- Terms & Conditions Checkbox -->
+               <h4>Select Content Notifcation:</h4>
+               <div class="checkbox-group">
+                {{contenttype}}
+          </div>
+  <br>
+  
+              <!-- Signup Button -->
+              <button type="submit" class="signup-btn">Submit</button>
+          </form>
+      </div>
+      
+    </div>
+   
+  </div>
+
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+  </body>
+</html>

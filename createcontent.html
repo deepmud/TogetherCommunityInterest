@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Membership | Together Culture</title>
+    <link
+      href="./https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/editcontent.css" rel="stylesheet" />
+  </head>
+  <body>
+    {{header}}
+    <div class="features">
+      {{sidebar}}
+      <div id="feature-box">
+        <div class="signup-container">
+          <h2>Create Content</h2>
+          <form action="./createcontent.html" method="post">
+              <!-- Email Input -->
+              <div class="flex">
+                <div class="input-group">
+                <label for="email">Name</label>
+                <input type="text" id="name" name="name" required pattern="[\w\D]{1,50}"  title=" less than 50 characters and no number">
+            </div>
+
+            <div class="input-group">
+              <label for="email">Subject</label>
+              <input type="text" id="name" name="subject" required pattern="[\w\D]{1,100}"  title="less than 100 characters and no number">
+          </div>
+        </div>
+      
+            <div class="flex">
+             {{startdate}}
+                </div>
+              <!-- Username Input -->
+        <div class="flex">
+          <div class="input-group">
+                  <label for="username">Summary</label>
+                  <textarea  name="Summary" id="Summary" rows="3" cols="80" required> </textarea>
+              </div>
+  
+            </div>
+           
+           
+            <!-- Gender Selection (Radio Buttons) -->
+        
+  <br>
+  
+               <!-- Terms & Conditions Checkbox -->
+               <h4>Select Content Series:</h4>
+               <div class="checkbox-group">
+               {{typename}}
+          </div>
+  <br>
+  
+
+    
+     
+              <!-- Signup Button -->
+              <button type="submit" class="signup-btn" onclick="validateForm()">Submit</button>
+          </form>
+      </div>
+      
+    </div>
+   
+  </div>
+
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+    <script>
+      function validateForm() {
+          let summary = document.getElementById("summary").value.trim();
+          if (summary === "") {
+              alert("Summary is required!");
+              return false;
+          }
+          return true;
+      }
+      </script>
+  </body>
+</html>

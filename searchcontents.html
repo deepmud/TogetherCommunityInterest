@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Community Membership | Together Culture</title>
+    <link
+      href="./https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="./css/searchevents.css" rel="stylesheet" />
+  </head>
+  <body>
+    {{header}}
+    <div class="features">
+      {{sidebar}}
+      <div id="feature-box">
+        <div class="tabletag" >{{contenttype}}</div>
+        <div class="cardflexer2">
+          <div class="content">
+            <div class="searchbar">
+              <input placeholder="Content search word" id="first"/>
+              <input  id="third" value="{{id}}" hidden/>
+              <button onclick="sendRequest()">Search {{contenttype}}</button>
+            </div>
+        <table  class="table table-striped table-hover"  style=" width: 100%;">
+         
+          <thead>
+            <tr>
+             
+              <th scope="col">Content Name </th>
+              <th scope="col">Author</th>
+              
+              <th scope="col">Subject</th>
+              <th scope="col">Content Type</th>
+
+              <th scope="col">Start Date</th>
+              <th scope="col">Date published</th>
+              <th scope="col"></th>
+              <th scope="col"></th>
+            </tr>
+          </thead>
+          <tbody id="response">
+            {{table1}}
+          </tbody>
+        </table>
+      <!-- </div>
+      </div> -->
+    </div>
+    </div>
+   
+  </div>
+  </div>
+
+    <div class="footer">&copy; 2024 Together Culture. All rights reserved.</div>
+
+    <script>
+      function sendRequest() {
+          const value1 = document.getElementById("first").value;
+          const value3 = document.getElementById("third").value;
+          
+          fetch("/getData", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ value1: value1,value3:value3})
+          })
+          .then(response => response.json())
+          .then(data => {
+              document.getElementById("response").innerHTML = data.message.toString();
+          })
+          .catch(error => console.error("Error:", error));
+      }
+  </script>
+
+  </body>
+</html>
